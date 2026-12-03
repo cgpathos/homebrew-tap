@@ -1,6 +1,6 @@
 cask "double-command" do
-  version "0.1.1"
-  sha256 "fb88b14ec3f85bb7ee663fc74d0f33c85c9472bf9f96626921584b60fd74facf"
+  version "0.2.0"
+  sha256 "7d64262167a7bf5f5764f899bf2269aacf17f75b5c66c44a00ae2f2524791f24"
 
   url "https://github.com/cgpathos/double-command/releases/download/v#{version}/DoubleCommand-#{version}.dmg"
   name "Double Command"
